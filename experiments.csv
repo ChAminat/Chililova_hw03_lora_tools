@@ -1,0 +1,6 @@
+name,trainable_params,train_minutes,peak_memory_gb,dev_accuracy
+lora_r8_attn_subset,2457600,38.3,3.61,56.0
+lora_r16_all_subset,10223616,39.5,3.83,59.0
+qlora_r16_all_subset,10223616,55.9,2.1,57.0
+lora_r16_all_full,10223616,58.2,3.83,60.67
+lora_r16_all_notool,10223616,86.2,3.84,79.33
